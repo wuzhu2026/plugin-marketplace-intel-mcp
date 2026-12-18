@@ -1,8 +1,12 @@
 # Plugin Marketplace Intelligence MCP (Atlassian + VS Code + WordPress)
 
+[![Apify Store](https://img.shields.io/badge/Apify%20Store-wuzhu%2Fplugin--marketplace--intel--mcp-00B2FF?logo=apify&logoColor=white)](https://apify.com/wuzhu/plugin-marketplace-intel-mcp)
+
 Find Jira and Confluence apps, Visual Studio Code extensions and WordPress plugins by keyword. Compare publisher identity, adoption, reviews, release activity, commercial models and public support links in a single ranked dataset. Use the results for competitor research, developer outreach or acquisition screening.
 
-This is a batch Apify Actor. Once deployed, add the Actor by its published owner/name to [Apify MCP](https://mcp.apify.com/). An AI agent can pass one JSON input, wait for the run and read the `records` output URL or the default dataset. The **Overview** view shows the ranking and listing links. No standalone MCP server or marketplace credentials are needed.
+**Live on Apify Store:** [apify.com/wuzhu/plugin-marketplace-intel-mcp](https://apify.com/wuzhu/plugin-marketplace-intel-mcp)
+
+This is a batch Apify Actor. Add `wuzhu/plugin-marketplace-intel-mcp` directly to [Apify MCP](https://mcp.apify.com/) (`https://mcp.apify.com`) from Claude Desktop, Cursor, or any MCP-compatible client. An AI agent can pass one JSON input, wait for the run and read the `records` output URL or the default dataset. The **Overview** view shows the ranking and listing links. No standalone MCP server or marketplace credentials are needed.
 
 ## Three example inputs
 
@@ -98,7 +102,7 @@ Publisher name matching is heuristic. A high score does not establish ownership,
 | `plugin-record` | $0.002 | Standard row, including a failed detail lookup that falls back to listing data |
 | `acquisition-enriched-detail` | $0.005 | Atlassian row with a successful detail lookup |
 
-Ten standard rows and two enriched rows cost $0.030 in events. Configure these names and prices in Apify Console before publication. The [reference pricing file](.actor/pay_per_event.json) does not activate billing. Local runs incur no Apify event charges.
+Ten standard rows and two enriched rows cost $0.030 in events on [Apify Store](https://apify.com/wuzhu/plugin-marketplace-intel-mcp). Local CLI runs incur no Apify event charges.
 
 ## Run locally
 
