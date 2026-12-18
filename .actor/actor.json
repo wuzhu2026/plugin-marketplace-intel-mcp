@@ -2,6 +2,7 @@
   "actorSpecification": 1,
   "name": "plugin-marketplace-intel-mcp",
   "title": "Plugin Marketplace Intel MCP (Atlassian, VS Code, WP)",
+  "description": "Cross-platform plugin & extension market intelligence (Atlassian Marketplace, VS Code Marketplace, WordPress.org) with unified schema and a 0-100 Dormant Acquisition Score for Micro-PE, indie hackers, and AI Agents via MCP.",
   "version": "0.1",
   "minMemoryMbytes": 128,
   "maxMemoryMbytes": 256,
