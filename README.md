@@ -100,7 +100,7 @@ Publisher name matching is heuristic. A high score does not establish ownership,
 | Event | USD per row | When applied |
 | --- | ---: | --- |
 | `plugin-record` | $0.002 | Standard row, including a failed detail lookup that falls back to listing data |
-| `acquisition-enriched-detail` | $0.005 | Atlassian row with a successful detail lookup |
+| `plugin-record-enriched` | $0.005 | Atlassian row with a successful detail lookup |
 
 Ten standard rows and two enriched rows cost $0.030 in events on [Apify Store](https://apify.com/wuzhu/plugin-marketplace-intel-mcp). Local CLI runs incur no Apify event charges.
 

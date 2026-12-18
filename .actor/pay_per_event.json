@@ -3,7 +3,7 @@
   "currency": "USD",
   "events": {
     "plugin-record": {"title": "Standard plugin record", "priceUsd": 0.002},
-    "acquisition-enriched-detail": {"title": "Plugin record with successful Atlassian detail lookup", "priceUsd": 0.005}
+    "plugin-record-enriched": {"title": "Plugin record with successful Atlassian detail lookup", "priceUsd": 0.005}
   },
   "noResultChargeUsd": 0
 }

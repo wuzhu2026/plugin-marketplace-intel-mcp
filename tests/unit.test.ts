@@ -288,7 +288,7 @@ test('PPE batches preserve order, never charge empty results, match dataset sche
     batches.map((b) => [b.eventName, b.rows.length]),
     [
       ['plugin-record', 2],
-      ['acquisition-enriched-detail', 1],
+      ['plugin-record-enriched', 1],
       ['plugin-record', 1],
     ],
   )

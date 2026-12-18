@@ -6,7 +6,7 @@ export function* billingBatches(records: PluginIntelRecord[]) {
     while (i < records.length && records[i].detailEnriched === enriched) i++
     yield {
       rows: records.slice(start, i),
-      eventName: enriched ? 'acquisition-enriched-detail' : 'plugin-record',
+      eventName: enriched ? 'plugin-record-enriched' : 'plugin-record',
     }
   }
 }
