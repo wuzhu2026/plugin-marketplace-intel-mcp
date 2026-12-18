@@ -1,0 +1,219 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "marketplace": {
+        "type": "string",
+        "enum": [
+          "atlassian",
+          "vscode",
+          "wordpress"
+        ]
+      },
+      "pluginId": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "tagline": {
+        "type": "string"
+      },
+      "marketplaceUrl": {
+        "type": "string"
+      },
+      "fetchedAt": {
+        "type": "string"
+      },
+      "pricingModel": {
+        "type": "string"
+      },
+      "categories": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "hostingType": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "acquisitionSignals": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "acquisitionLeadScore": {
+        "type": "number"
+      },
+      "detailEnriched": {
+        "type": "boolean"
+      },
+      "vendorWebsite": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "supportUrl": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "repositoryUrl": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "latestVersion": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "lastUpdatedAt": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "activeInstalls": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "installTrend30d": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "ratingAvg": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "ratingCount": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "supportResolutionRate": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "daysSinceLastUpdate": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "vendorName": {
+        "type": "string"
+      },
+      "vendorDomainVerified": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "marketplace",
+      "pluginId",
+      "name",
+      "tagline",
+      "marketplaceUrl",
+      "fetchedAt",
+      "pricingModel",
+      "categories",
+      "hostingType",
+      "acquisitionSignals",
+      "acquisitionLeadScore",
+      "detailEnriched",
+      "vendorWebsite",
+      "supportUrl",
+      "repositoryUrl",
+      "latestVersion",
+      "lastUpdatedAt",
+      "activeInstalls",
+      "installTrend30d",
+      "ratingAvg",
+      "ratingCount",
+      "supportResolutionRate",
+      "daysSinceLastUpdate",
+      "vendorName",
+      "vendorDomainVerified"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "marketplace",
+          "name",
+          "vendorName",
+          "activeInstalls",
+          "ratingAvg",
+          "daysSinceLastUpdate",
+          "pricingModel",
+          "acquisitionLeadScore",
+          "marketplaceUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "marketplace": {
+            "label": "Marketplace",
+            "format": "text"
+          },
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "vendorName": {
+            "label": "Vendor name",
+            "format": "text"
+          },
+          "activeInstalls": {
+            "label": "Active installs",
+            "format": "number"
+          },
+          "ratingAvg": {
+            "label": "Rating avg",
+            "format": "number"
+          },
+          "daysSinceLastUpdate": {
+            "label": "Days since last update",
+            "format": "number"
+          },
+          "pricingModel": {
+            "label": "Pricing model",
+            "format": "text"
+          },
+          "acquisitionLeadScore": {
+            "label": "Acquisition lead score",
+            "format": "number"
+          },
+          "marketplaceUrl": {
+            "label": "Marketplace url",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

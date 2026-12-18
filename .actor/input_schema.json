@@ -1,0 +1,124 @@
+{
+  "title": "Plugin Marketplace Intelligence",
+  "description": "Search three plugin catalogs and rank matching listings.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "marketplaces": {
+      "title": "Marketplaces",
+      "description": "Choose one or more public catalogs.",
+      "type": "array",
+      "editor": "select",
+      "default": [
+        "atlassian",
+        "vscode",
+        "wordpress"
+      ],
+      "prefill": [
+        "atlassian",
+        "vscode",
+        "wordpress"
+      ],
+      "items": {
+        "type": "string",
+        "enum": [
+          "atlassian",
+          "vscode",
+          "wordpress"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "query": {
+      "title": "Search query",
+      "description": "Keyword or phrase. Leave empty to browse ranked listings.",
+      "type": "string",
+      "editor": "textfield",
+      "default": "",
+      "prefill": ""
+    },
+    "sortBy": {
+      "title": "Sort by",
+      "description": "Rank returned candidates across all selected catalogs.",
+      "type": "string",
+      "editor": "select",
+      "default": "popular",
+      "prefill": "popular",
+      "enum": [
+        "popular",
+        "trending",
+        "rating",
+        "recently_updated",
+        "acquisition_score"
+      ]
+    },
+    "maxItemsPerMarketplace": {
+      "title": "Candidates per marketplace",
+      "description": "Maximum listings fetched per source before filtering.",
+      "type": "integer",
+      "editor": "number",
+      "default": 20,
+      "prefill": 20,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "minInstalls": {
+      "title": "Minimum installs",
+      "description": "Require at least this many reported installs.",
+      "type": "integer",
+      "editor": "number",
+      "default": 0,
+      "prefill": 0,
+      "minimum": 0
+    },
+    "minRating": {
+      "title": "Minimum rating",
+      "description": "Minimum star rating on a five-point scale.",
+      "type": "number",
+      "editor": "number",
+      "default": 0,
+      "prefill": 0,
+      "minimum": 0,
+      "maximum": 5
+    },
+    "minDaysSinceUpdate": {
+      "title": "Minimum days since update",
+      "description": "Require this many full days of inactivity.",
+      "type": "integer",
+      "editor": "number",
+      "default": 0,
+      "prefill": 0,
+      "minimum": 0
+    },
+    "pricingFilter": {
+      "title": "Pricing",
+      "description": "Paid includes freemium. All includes unknown pricing.",
+      "type": "string",
+      "editor": "select",
+      "default": "all",
+      "prefill": "all",
+      "enum": [
+        "all",
+        "free",
+        "paid"
+      ]
+    },
+    "enrichDetails": {
+      "title": "Fetch Atlassian details",
+      "description": "Look up contact links and last modification dates. Enriched rows cost USD 0.005 each.",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": false,
+      "prefill": false
+    },
+    "excludeBigVendors": {
+      "title": "Exclude large vendors",
+      "description": "Remove matches from the enterprise publisher list.",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": false,
+      "prefill": false
+    }
+  }
+}

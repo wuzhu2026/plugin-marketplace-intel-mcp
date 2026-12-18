@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Plugin marketplace intelligence",
+  "properties": {
+    "records": {
+      "type": "string",
+      "title": "Ranked plugin records",
+      "description": "Default dataset items including publisher, installs, ratings, update dates, contact links and acquisition signals.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
