@@ -4,9 +4,17 @@
 
 Find Jira and Confluence apps, Visual Studio Code extensions and WordPress plugins by keyword. Compare publisher identity, adoption, reviews, release activity, commercial models and public support links in a single ranked dataset. Use the results for competitor research, developer outreach or acquisition screening.
 
-**Live on Apify Store:** [apify.com/wuzhu/plugin-marketplace-intel-mcp](https://apify.com/wuzhu/plugin-marketplace-intel-mcp)
+## MCP quick start
 
-This is a batch Apify Actor. Add `wuzhu/plugin-marketplace-intel-mcp` directly to [Apify MCP](https://mcp.apify.com/) (`https://mcp.apify.com`) from Claude Desktop, Cursor, or any MCP-compatible client. An AI agent can pass one JSON input, wait for the run and read the `records` output URL or the default dataset. The **Overview** view shows the ranking and listing links. No standalone MCP server or marketplace credentials are needed.
+**Official MCP Registry ID** [`io.github.wuzhu2026/plugin-marketplace-intel-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.wuzhu2026/plugin-marketplace-intel-mcp)
+
+1. Add this **Streamable HTTP** endpoint to your MCP client: `https://mcp.apify.com/?actors=wuzhu/plugin-marketplace-intel-mcp`
+2. Authenticate with Apify via OAuth or a Bearer token in the `Authorization` header. Never put tokens in the URL.
+3. Call `tools/list` to find `wuzhu--plugin-marketplace-intel-mcp`, then run it with one of the [example inputs](#three-example-inputs).
+
+**Pay-Per-Event (PPE)** · One event per returned listing. Empty results are free. See [Apify Store](https://apify.com/wuzhu/plugin-marketplace-intel-mcp) for pricing.
+
+Each JSON input starts one batch run. When it finishes, read the ranked listings from the `records` output URL or the default dataset. The **Overview** view shows the ranking and listing links. No standalone MCP server or marketplace credentials are needed.
 
 ## Three example inputs
 
