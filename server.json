@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.wuzhu2026/plugin-marketplace-intel-mcp",
+  "description": "Compare Atlassian, VS Code and WordPress plugin listings via Apify MCP. Auth needed. Pay per event.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/wuzhu2026/plugin-marketplace-intel-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=wuzhu/plugin-marketplace-intel-mcp"
+    }
+  ]
+}
