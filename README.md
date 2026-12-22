@@ -16,6 +16,56 @@ Find Jira and Confluence apps, Visual Studio Code extensions and WordPress plugi
 
 Each JSON input starts one batch run. When it finishes, read the ranked listings from the `records` output URL or the default dataset. The **Overview** view shows the ranking and listing links. No standalone MCP server or marketplace credentials are needed.
 
+## Quick Setup (Claude Desktop / Cursor / Windsurf / Claude Code)
+
+Choose one client. For token-based setup, replace `<YOUR_APIFY_TOKEN>` with your [Apify API token](https://console.apify.com/settings/integrations) locally. Keep credentials out of version control. If you already have `mcpServers`, merge only the new entry.
+
+### Claude Desktop
+
+In **Settings → Connectors**, add a custom connector named `plugin-marketplace-intel`. Paste this URL and sign in with Apify via OAuth.
+
+```text
+https://mcp.apify.com/?actors=wuzhu/plugin-marketplace-intel-mcp
+```
+
+### Cursor
+
+Save in `~/.cursor/mcp.json` and enable the server in Cursor.
+
+```json
+{
+  "mcpServers": {
+    "plugin-marketplace-intel": {
+      "url": "https://mcp.apify.com/?actors=wuzhu/plugin-marketplace-intel-mcp",
+      "headers": { "Authorization": "Bearer <YOUR_APIFY_TOKEN>" }
+    }
+  }
+}
+```
+
+### Windsurf
+
+Save in `~/.codeium/windsurf/mcp_config.json` and refresh Cascade’s MCP servers.
+
+```json
+{
+  "mcpServers": {
+    "plugin-marketplace-intel": {
+      "serverUrl": "https://mcp.apify.com/?actors=wuzhu/plugin-marketplace-intel-mcp",
+      "headers": { "Authorization": "Bearer <YOUR_APIFY_TOKEN>" }
+    }
+  }
+}
+```
+
+### Claude Code
+
+Run from your project directory, then check the connection with `/mcp` in Claude Code.
+
+```sh
+claude mcp add --transport http plugin-marketplace-intel "https://mcp.apify.com/?actors=wuzhu/plugin-marketplace-intel-mcp" --header "Authorization: Bearer <YOUR_APIFY_TOKEN>"
+```
+
 ## Three example inputs
 
 ### Compare Git integrations across all three stores
