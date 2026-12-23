@@ -4,20 +4,18 @@
 
 Compare installs, ratings and update dates across WordPress plugins, VS Code extensions and Atlassian apps. Spot popular plugins that may need a new maintainer.
 
+[WordPress plugin sample](https://wuzhu2026.github.io/notes/wordpress-stale-plugins-2026.html) — View and copy the table for free. The data comes from the WordPress.org public plugin directory. Other supported sources are the official VS Code and Atlassian marketplaces. Hosted calls are billed per returned item.
+
 ## Quick Try — 1 marketplace, 1 keyword, 1 record
 
 1. Open the [Apify Store listing](https://apify.com/wuzhu/plugin-marketplace-intel-mcp), click **Try** or **Start** and sign in to Apify. No MCP setup is needed.
 2. In **Input → JSON**, replace the entire input with this query.
 
 ```json
-{
-  "marketplaces": ["wordpress"],
-  "query": "git",
-  "maxItemsPerMarketplace": 1
-}
+{"marketplaces":["wordpress"],"query":"git","maxItemsPerMarketplace":1}
 ```
 
-**Pay per event.** One returned WordPress record costs $0.002 at the base rate ($2/1,000 standard records). Eligible Apify subscribers may see Store rates starting at $1.40/1,000. The live Store price for your account applies. No matches means no record charge.
+**Base price** (pay per event) — $0.002/item (standard), $0.005/item (enriched). That’s $2/1,000 standard items and $5/1,000 enriched items. Eligible Apify subscribers may see Store rates starting at $1.40/1,000. The live Store price for your account applies. No matches means no record charge.
 
 Click **Start** to run. Open **Output → Ranked plugin records** or the default dataset’s **Overview**. Look for one WordPress match and compare its `activeInstalls`, `ratingAvg` and `lastUpdatedAt`. If the dataset is empty, check the run log for warnings.
 
