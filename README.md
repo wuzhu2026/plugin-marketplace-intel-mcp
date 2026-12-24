@@ -1,6 +1,8 @@
-# Plugin Marketplace Intelligence MCP (Atlassian + VS Code + WordPress)
+# Plugin Marketplace Intelligence MCP (Atlassian + VS Code + WordPress) — by Wuzhu
 
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-wuzhu%2Fplugin--marketplace--intel--mcp-00B2FF?logo=apify&logoColor=white)](https://apify.com/wuzhu/plugin-marketplace-intel-mcp)
+
+Part of the [Wuzhu MCP Hub](https://wuzhu2026.github.io/mcp.html) (`io.github.wuzhu2026/plugin-marketplace-intel-mcp`).
 
 Compare installs, ratings and update dates across WordPress plugins, VS Code extensions and Atlassian apps. Spot popular plugins that may need a new maintainer.
 
